@@ -21,6 +21,8 @@ menu:
           url: ns/
         - name: Quick malware analysis
           url: QMA/
+        - name: Microsoft 365 Security
+          url: m365/
         #   url: courses/
         #   weight: 3
         # - name: Data
@@ -72,6 +74,8 @@ params:
               url: df/
             - name: Network Security
               url: ns/
+            - name: Microsoft 365 Security Labs
+              url: m365/
             # - name: Courses
             #   url: courses/
             # - name: Tags
