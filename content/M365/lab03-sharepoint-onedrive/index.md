@@ -1,6 +1,6 @@
 ---
 title: "SharePoint permissions: sharing is not restricting"
-date: 2026-11-14
+date: 2026-11-05
 tags: ["SharePoint", "OneDrive", "Permissions", "External sharing", "Data protection"]
 author: ["Victor"]
 description: "Hub sites, permission inheritance, external sharing and versioning in SharePoint Online, and why my weakest lab taught me the most about permissions."

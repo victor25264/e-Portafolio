@@ -1,6 +1,6 @@
 ---
 title: "Hybrid identity: who owns an account that lives in two places"
-date: 2026-12-16
+date: 2026-12-08
 tags: ["Hybrid identity", "Cloud Sync", "Active Directory", "Migration", "Entra ID"]
 author: ["Victor"]
 description: "Entra Cloud Sync from a lab domain, soft match by UPN, deleting and restoring synced users, password hash sync, source-of-authority transfer and an IMAP mail migration."

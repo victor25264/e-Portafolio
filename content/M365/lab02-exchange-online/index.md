@@ -1,6 +1,6 @@
 ---
 title: "Exchange Online: mailbox permissions, mail flow rules and email authentication"
-date: 2026-11-12
+date: 2026-11-03
 tags: ["Exchange Online", "Mail flow", "SPF", "DKIM", "DMARC"]
 author: ["Victor"]
 description: "Shared mailboxes, delegation, mail flow rules, quarantine and SPF, DKIM and DMARC in Exchange Online, tested with Message Trace instead of just configured."

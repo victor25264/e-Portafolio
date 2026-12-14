@@ -1,6 +1,6 @@
 ---
 title: "Defender XDR advanced: attack disruption, unified RBAC and NRT rules"
-date: 2026-12-28
+date: 2026-12-19
 tags: ["Defender XDR", "Attack disruption", "RBAC", "NRT detection", "Exposure Management"]
 author: ["Victor"]
 description: "Checking the prerequisites for automatic attack disruption, least-privilege unified RBAC, critical asset classification, attack paths and a near-real-time detection rule that alerted in three minutes."

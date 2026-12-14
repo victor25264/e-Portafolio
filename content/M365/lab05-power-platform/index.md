@@ -1,6 +1,6 @@
 ---
 title: "Power Platform: when your own DLP policy breaks your flow"
-date: 2026-11-21
+date: 2026-11-12
 tags: ["Power Platform", "Power Automate", "DLP", "Governance", "Low-code"]
 author: ["Victor"]
 description: "A leave request app with Power Apps and Power Automate, and a Power Platform data policy that would have suspended the very flow it was meant to protect."

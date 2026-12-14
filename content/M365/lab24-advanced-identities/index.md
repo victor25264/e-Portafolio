@@ -1,6 +1,6 @@
 ---
 title: "Beyond users: apps, consent, partners and compliant networks"
-date: 2026-11-27
+date: 2026-11-19
 tags: ["Entra ID", "Workload identities", "Consent phishing", "B2B", "Global Secure Access"]
 author: ["Victor"]
 description: "Workload identity inventory, user consent and admin approval, revoking OAuth grants, cross-tenant settings, compliant network and certificate-based authentication in Entra ID."

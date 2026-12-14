@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Graph PowerShell: a security report that says \"unknown\""
-date: 2026-12-02
+date: 2026-11-24
 tags: ["Microsoft Graph", "PowerShell", "Automation", "Least privilege", "MFA"]
 author: ["Victor"]
 description: "Building a weekly MFA, licence and privileged role report with Microsoft Graph PowerShell, least-privilege scopes, app-only authentication with a certificate and the bug that hid a Global Administrator."

@@ -1,6 +1,6 @@
 ---
 title: "DLP and insider risk: the employee who resigned"
-date: 2026-12-23
+date: 2026-12-15
 tags: ["Microsoft Purview", "DLP", "Insider Risk Management", "Communication Compliance", "Data protection"]
 author: ["Victor"]
 description: "Data loss prevention for email, files and devices in simulation, Insider Risk Management with an HR connector, and Communication Compliance, plus the hypotheses that the evidence contradicted."

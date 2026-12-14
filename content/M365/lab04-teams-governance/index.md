@@ -1,6 +1,6 @@
 ---
 title: "Teams governance: who creates teams and who can talk to us"
-date: 2026-11-19
+date: 2026-11-10
 tags: ["Microsoft Teams", "Governance", "External access", "Guests", "Social engineering"]
 author: ["Victor"]
 description: "Restricting team creation, private and shared channels, guest versus external access, meeting policies and group expiration in Microsoft Teams."

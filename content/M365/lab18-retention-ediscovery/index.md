@@ -1,6 +1,6 @@
 ---
 title: "Retention, audit and eDiscovery: a litigation from start to finish"
-date: 2026-12-14
+date: 2026-12-05
 tags: ["Microsoft Purview", "Retention", "eDiscovery", "Audit", "Compliance"]
 author: ["Victor"]
 description: "A seven-year retention policy, audit searches, an eDiscovery Premium case with holds, purge and recovery of evidence, a review set and delay holds in Microsoft Purview."

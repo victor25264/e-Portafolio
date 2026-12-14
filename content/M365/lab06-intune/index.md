@@ -1,6 +1,6 @@
 ---
 title: "Intune: identity, enrolment and the signal Conditional Access reads"
-date: 2026-11-17
+date: 2026-11-07
 tags: ["Intune", "Endpoint management", "Compliance", "MAM", "Autopilot"]
 author: ["Victor"]
 description: "Enrolling a Windows VM in Intune, compliance policies, app deployment, app protection for personal phones and update rings, and the mental model I was missing."

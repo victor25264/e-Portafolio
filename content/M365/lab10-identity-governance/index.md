@@ -1,6 +1,6 @@
 ---
 title: "Identity governance: no standing privileges and reviews that actually review"
-date: 2026-11-25
+date: 2026-11-17
 tags: ["Entra ID", "PIM", "Access reviews", "Entitlement management", "Governance"]
 author: ["Victor"]
 description: "Privileged Identity Management for roles and groups, approvals, access reviews for guests and access packages for a partner project."

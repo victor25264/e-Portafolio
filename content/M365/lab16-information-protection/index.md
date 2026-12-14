@@ -1,6 +1,6 @@
 ---
 title: "Sensitivity labels: order, encryption and what a container label does not do"
-date: 2026-12-12
+date: 2026-12-03
 tags: ["Microsoft Purview", "Information protection", "Sensitivity labels", "Encryption", "PCI"]
 author: ["Victor"]
 description: "Reviewing Microsoft's default sensitivity labels, label policies with downgrade justification, service-side auto-labeling for card numbers, encryption and container labels in Microsoft Purview."

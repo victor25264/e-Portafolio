@@ -1,6 +1,6 @@
 ---
 title: "Identity Protection: acting on the risk Microsoft already detects"
-date: 2026-11-23
+date: 2026-11-14
 tags: ["Entra ID", "Identity Protection", "Conditional Access", "Risk", "KQL"]
 author: ["Victor"]
 description: "Risk-based Conditional Access, a simulated risky sign-in from Tor, investigation, risk feedback and hunting in EntraIdSignInEvents."

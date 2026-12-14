@@ -1,6 +1,6 @@
 ---
 title: "Conditional Access: nine policies and the mistakes What If caught"
-date: 2026-11-10
+date: 2026-10-31
 tags: ["Entra ID", "Conditional Access", "Zero Trust", "MFA", "Identity"]
 author: ["Victor"]
 description: "Designing a Zero Trust baseline of nine Conditional Access policies for a fictitious company, and the configuration mistakes that What If exposed before they locked anyone out."

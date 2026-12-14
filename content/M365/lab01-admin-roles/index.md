@@ -1,6 +1,6 @@
 ---
 title: "Admin roles and administrative units: least privilege in practice"
-date: 2026-11-05
+date: 2026-10-27
 tags: ["Entra ID", "RBAC", "Least privilege", "Administrative units"]
 author: ["Victor"]
 description: "Delegating helpdesk work in Microsoft 365 with scoped roles and administrative units, and the empty administrative unit that delegated nothing."

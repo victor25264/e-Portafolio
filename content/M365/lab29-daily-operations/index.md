@@ -1,6 +1,6 @@
 ---
 title: "Daily operations: four tickets and what each one taught me"
-date: 2026-11-30
+date: 2026-11-21
 tags: ["Operations", "Exchange Online", "Conditional Access", "Recovery", "Service health"]
 author: ["Victor"]
 description: "Second-line support in Microsoft 365: a missing email, a Conditional Access block, recovering deleted data and users, and writing an accurate note to management about a Microsoft outage."

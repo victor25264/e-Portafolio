@@ -1,6 +1,6 @@
 ---
 title: "Defender XDR and Advanced Hunting: a custom detection for encoded PowerShell"
-date: 2026-12-25
+date: 2026-12-17
 tags: ["Defender XDR", "Advanced Hunting", "KQL", "Custom detection", "SOC"]
 author: ["Victor"]
 description: "Working an incident end to end in Defender XDR, three hunting queries, and a custom detection rule for encoded PowerShell that decodes the command for the analyst."

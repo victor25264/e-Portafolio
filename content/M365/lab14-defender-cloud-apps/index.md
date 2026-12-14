@@ -1,6 +1,6 @@
 ---
 title: "Defender for Cloud Apps: shadow IT, OAuth apps and session control"
-date: 2026-12-21
+date: 2026-12-12
 tags: ["Defender for Cloud Apps", "CASB", "Shadow IT", "OAuth", "Session control"]
 author: ["Victor"]
 description: "Cloud Discovery through Defender for Endpoint, blocking an unsanctioned app, the Microsoft 365 connector, OAuth app review, a session policy that blocks downloads on unmanaged devices and a mass download alert."

@@ -1,6 +1,6 @@
 ---
 title: "Incident response end to end: access versus persistence"
-date: 2026-12-08
+date: 2026-11-28
 tags: ["Incident Response", "Defender XDR", "Exchange Online", "KQL", "Phishing"]
 author: ["Victor"]
 description: "An end-to-end account compromise exercise in Microsoft 365: phishing simulation, hunting with KQL, containment, and why nobody noticed the forwarding rule."

@@ -1,6 +1,6 @@
 ---
 title: "Defender for Endpoint: I predicted audit first, then deployed block first"
-date: 2026-12-18
+date: 2026-12-10
 tags: ["Defender for Endpoint", "EDR", "ASR", "Intune", "Incident response"]
 author: ["Victor"]
 description: "Onboarding through Intune, antivirus and tamper protection, attack surface reduction rules, isolation, indicators and the Defender risk signal feeding Conditional Access."

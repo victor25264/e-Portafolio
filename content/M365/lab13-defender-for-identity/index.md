@@ -1,6 +1,6 @@
 ---
 title: "Defender for Identity: seeing is not alerting"
-date: 2026-12-10
+date: 2026-12-01
 tags: ["Defender for Identity", "Active Directory", "Threat Detection", "Recon", "KQL"]
 author: ["Victor"]
 description: "Deploying the Defender for Identity v3 sensor on a lab domain controller, and why the first reconnaissance produced events but no alert."

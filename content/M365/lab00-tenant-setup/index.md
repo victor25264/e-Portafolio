@@ -1,6 +1,6 @@
 ---
 title: "Setting up the tenant: the break glass account comes first"
-date: 2026-11-04
+date: 2026-10-24
 tags: ["Entra ID", "Licensing", "PowerShell", "Emergency access", "Identity"]
 author: ["Victor"]
 description: "Preparing a Microsoft 365 practice tenant: users, dynamic groups, group-based licensing, PowerShell modules and the emergency access account I got wrong."

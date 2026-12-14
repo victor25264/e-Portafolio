@@ -1,6 +1,6 @@
 ---
 title: "Passwordless and phishing-resistant MFA: not all passkeys are equal"
-date: 2026-11-07
+date: 2026-10-29
 tags: ["Entra ID", "MFA", "Passkeys", "FIDO2", "Phishing"]
 author: ["Victor"]
 description: "Migrating to the authentication methods policy, number matching, passkeys, Temporary Access Pass and a phishing-resistant authentication strength in Microsoft Entra ID."

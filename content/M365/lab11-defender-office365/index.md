@@ -1,6 +1,6 @@
 ---
 title: "Defender for Office 365: the preset that protected nobody"
-date: 2026-12-04
+date: 2026-11-26
 tags: ["Defender for Office 365", "Phishing", "BEC", "Email security", "Attack simulation"]
 author: ["Victor"]
 description: "Preset security policies, impersonation protection, Safe Links and Safe Attachments, Threat Explorer remediation, attack simulation and the user-reported mailbox, each tested with real messages."
